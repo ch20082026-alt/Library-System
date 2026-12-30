@@ -1,0 +1,17 @@
+{
+  "autor": [
+    {
+      "nome": "",
+      "obra": "",
+      "editora": "",
+      "id": "zAp2PLy4fsY"
+    },
+    {
+      "nome": "Carlos",
+      "obra": "",
+      "editora": "",
+      "id": "FA-nomn2gEE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

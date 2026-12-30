@@ -1,0 +1,40 @@
+{
+  "livro": [
+    {
+      "'nome": "",
+      "autor": "",
+      "editora": "",
+      "categoria": "",
+      "id": "-gxj06xJ3Pg"
+    },
+    {
+      "nome": "os três mosqueteiros",
+      "autor": "Alexandre Dumas, Pai",
+      "editora": "Abril cultural",
+      "categoria": "Romance",
+      "id": "dA2nRqCFIek"
+    },
+    {
+      "nome": "Sociedade do cansaço",
+      "autor": "Byu Chu Ran",
+      "editora": "Vozes",
+      "categoria": "Outro",
+      "id": "Ax3ABlkBR5M"
+    },
+    {
+      "nome": "Matemática",
+      "autor": "Bonjorno",
+      "editora": "Prisma",
+      "categoria": "Outro",
+      "id": "xW2GXN_kUBI"
+    },
+    {
+      "nome": "Memórias póstumas",
+      "autor": "Brás Cubas",
+      "editora": "gente",
+      "categoria": "Romance",
+      "id": "BROEx8alOYw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

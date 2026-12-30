@@ -1,0 +1,21 @@
+<form [formGroup]="autor" (ngSubmit)="adicionarAutor()">
+    <div class="container py-4">
+        <div class="mb-3">
+        <label for="name" class="form-label">Nome do autor</label>
+        <input type="text" class="form-control" id="name" placeholder=""
+        formControlName="nome">
+      </div>
+      <div class="mb-3">
+        <label for="name" class="form-label">Obra</label>
+        <input type="text" class="form-control" id="name" placeholder="Ex: Os três mosqueteiros">
+      </div>
+      <div class="mb-3">
+        <label for="name" class="form-label">Editora</label>
+        <input type="text" class="form-control" id="name" placeholder="Ex: FNDE">
+      </div>
+      
+      <button class="btn btn-success" type="submit">Adicionar</button>
+    </div>
+    
+</form>
+
